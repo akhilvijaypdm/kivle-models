@@ -1,0 +1,1953 @@
+{
+ "albums": [
+  [
+   "People",
+   [
+    "a photo of a person",
+    "a photo of people",
+    "a portrait photo of a man",
+    "a portrait photo of a woman"
+   ]
+  ],
+  [
+   "Selfies",
+   [
+    "a selfie",
+    "a close-up selfie of a person looking at the phone camera"
+   ]
+  ],
+  [
+   "Mirror selfies",
+   [
+    "a mirror selfie",
+    "a person taking a photo in a mirror"
+   ]
+  ],
+  [
+   "Group photos",
+   [
+    "a group photo of many people",
+    "a group of friends posing together for a photo"
+   ]
+  ],
+  [
+   "Portraits",
+   [
+    "a portrait photo of a person",
+    "a professional portrait with blurred background"
+   ]
+  ],
+  [
+   "Kids & babies",
+   [
+    "a photo of a baby",
+    "a photo of a small child",
+    "kids playing"
+   ]
+  ],
+  [
+   "Newborns",
+   [
+    "a newborn baby",
+    "a sleeping newborn baby"
+   ]
+  ],
+  [
+   "Couples",
+   [
+    "a photo of a couple together",
+    "a romantic couple photo"
+   ]
+  ],
+  [
+   "Family",
+   [
+    "a family photo",
+    "parents with their children",
+    "a family sitting together at home"
+   ]
+  ],
+  [
+   "Elders",
+   [
+    "an old man",
+    "an old woman",
+    "grandparents"
+   ]
+  ],
+  [
+   "Friends",
+   [
+    "friends hanging out",
+    "friends laughing together",
+    "friends on a trip"
+   ]
+  ],
+  [
+   "Weddings",
+   [
+    "a wedding photo",
+    "a bride and groom",
+    "an Indian wedding ceremony"
+   ]
+  ],
+  [
+   "Brides",
+   [
+    "an Indian bride in jewellery",
+    "a bride in a wedding saree"
+   ]
+  ],
+  [
+   "Engagements & receptions",
+   [
+    "an engagement ceremony",
+    "a wedding reception stage"
+   ]
+  ],
+  [
+   "Birthday parties",
+   [
+    "a birthday party",
+    "a birthday cake with candles",
+    "people celebrating a birthday"
+   ]
+  ],
+  [
+   "Parties & celebrations",
+   [
+    "a party with balloons and decorations",
+    "people celebrating at a party"
+   ]
+  ],
+  [
+   "Festivals",
+   [
+    "a festival celebration",
+    "festival lights and lamps",
+    "a temple festival with decorated elephants"
+   ]
+  ],
+  [
+   "Onam",
+   [
+    "an Onam pookalam flower carpet",
+    "an Onam sadya feast",
+    "people in Kerala traditional dress for Onam"
+   ]
+  ],
+  [
+   "Vishu",
+   [
+    "a Vishu kani arrangement with konna flowers",
+    "Vishu festival"
+   ]
+  ],
+  [
+   "Christmas",
+   [
+    "a Christmas tree",
+    "Christmas decorations and stars",
+    "a Christmas celebration"
+   ]
+  ],
+  [
+   "Diwali",
+   [
+    "Diwali lamps",
+    "diwali fireworks",
+    "rangoli"
+   ]
+  ],
+  [
+   "Eid",
+   [
+    "an Eid celebration",
+    "people in a mosque on Eid",
+    "Eid food"
+   ]
+  ],
+  [
+   "Graduation",
+   [
+    "a graduation ceremony",
+    "students in graduation gowns"
+   ]
+  ],
+  [
+   "School & college",
+   [
+    "school students",
+    "a college campus",
+    "students in uniform"
+   ]
+  ],
+  [
+   "Classrooms",
+   [
+    "a classroom",
+    "a teacher in a classroom",
+    "students sitting in a class"
+   ]
+  ],
+  [
+   "Office events",
+   [
+    "an office party",
+    "a team photo at work",
+    "a corporate event"
+   ]
+  ],
+  [
+   "Meetings & conferences",
+   [
+    "a meeting room with people",
+    "a conference with a speaker on stage"
+   ]
+  ],
+  [
+   "Concerts & stage shows",
+   [
+    "a concert",
+    "a stage show with lights",
+    "a person singing on stage"
+   ]
+  ],
+  [
+   "Dance",
+   [
+    "people dancing",
+    "a classical dance performance",
+    "a dance show"
+   ]
+  ],
+  [
+   "Prayers & rituals",
+   [
+    "a religious ritual",
+    "a pooja with lamps and flowers",
+    "people praying"
+   ]
+  ],
+  [
+   "Maternity",
+   [
+    "a pregnant woman",
+    "a maternity photoshoot"
+   ]
+  ],
+  [
+   "Hospital",
+   [
+    "a hospital room",
+    "a patient in a hospital bed",
+    "doctors and nurses"
+   ]
+  ],
+  [
+   "Cars",
+   [
+    "a photo of a car",
+    "a car parked on the road",
+    "a car on the street"
+   ]
+  ],
+  [
+   "Luxury cars",
+   [
+    "a luxury car",
+    "a sports car",
+    "a Mercedes or BMW or Audi car"
+   ]
+  ],
+  [
+   "SUVs & jeeps",
+   [
+    "an SUV",
+    "a jeep",
+    "an off-road vehicle"
+   ]
+  ],
+  [
+   "Vintage cars",
+   [
+    "a vintage car",
+    "a classic old car"
+   ]
+  ],
+  [
+   "Motorcycles",
+   [
+    "a motorcycle",
+    "a superbike",
+    "a person riding a motorbike"
+   ]
+  ],
+  [
+   "Scooters",
+   [
+    "a scooter",
+    "a scooty",
+    "a person on a scooter"
+   ]
+  ],
+  [
+   "Bicycles",
+   [
+    "a bicycle",
+    "a person cycling"
+   ]
+  ],
+  [
+   "Auto rickshaws",
+   [
+    "an auto rickshaw",
+    "a three-wheeler tuk tuk"
+   ]
+  ],
+  [
+   "Buses",
+   [
+    "a bus",
+    "a bus on the road",
+    "a bus stand"
+   ]
+  ],
+  [
+   "Trucks & lorries",
+   [
+    "a truck",
+    "a lorry",
+    "a goods vehicle"
+   ]
+  ],
+  [
+   "Tractors & JCBs",
+   [
+    "a tractor",
+    "a JCB excavator",
+    "construction machinery"
+   ]
+  ],
+  [
+   "Boats & ships",
+   [
+    "a boat",
+    "a ship",
+    "a fishing boat"
+   ]
+  ],
+  [
+   "Houseboats",
+   [
+    "a houseboat on backwaters",
+    "a Kerala houseboat"
+   ]
+  ],
+  [
+   "Planes",
+   [
+    "an airplane",
+    "an airplane in the sky",
+    "a view from an airplane window"
+   ]
+  ],
+  [
+   "Airports",
+   [
+    "an airport terminal",
+    "an airport check-in counter",
+    "planes at an airport"
+   ]
+  ],
+  [
+   "Trains",
+   [
+    "a train",
+    "a train on the railway track"
+   ]
+  ],
+  [
+   "Railway stations",
+   [
+    "a railway station platform",
+    "people waiting at a train station"
+   ]
+  ],
+  [
+   "Metro",
+   [
+    "a metro train",
+    "a metro station"
+   ]
+  ],
+  [
+   "Car interiors",
+   [
+    "the interior of a car",
+    "a car dashboard and steering wheel",
+    "car seats"
+   ]
+  ],
+  [
+   "Speedometers & dashboards",
+   [
+    "a car speedometer",
+    "an odometer reading",
+    "a bike dashboard"
+   ]
+  ],
+  [
+   "Number plates",
+   [
+    "a vehicle number plate",
+    "a car license plate close up"
+   ]
+  ],
+  [
+   "Car damage",
+   [
+    "a damaged car",
+    "a dent on a car",
+    "a scratch on a car body",
+    "a car accident"
+   ]
+  ],
+  [
+   "Tyres & wheels",
+   [
+    "a car tyre",
+    "alloy wheels",
+    "a flat tyre"
+   ]
+  ],
+  [
+   "Garages & car service",
+   [
+    "a car service garage",
+    "a mechanic repairing a car",
+    "a car on a lift in a workshop"
+   ]
+  ],
+  [
+   "Fuel stations",
+   [
+    "a petrol pump",
+    "a fuel station"
+   ]
+  ],
+  [
+   "Parking",
+   [
+    "a parking lot",
+    "cars parked in a row"
+   ]
+  ],
+  [
+   "Dogs",
+   [
+    "a photo of a dog",
+    "a dog playing"
+   ]
+  ],
+  [
+   "Puppies",
+   [
+    "a puppy",
+    "a cute small puppy"
+   ]
+  ],
+  [
+   "Cats",
+   [
+    "a photo of a cat",
+    "a kitten"
+   ]
+  ],
+  [
+   "Birds",
+   [
+    "a photo of a bird",
+    "a bird on a branch"
+   ]
+  ],
+  [
+   "Parrots",
+   [
+    "a parrot",
+    "a colourful parrot"
+   ]
+  ],
+  [
+   "Peacocks",
+   [
+    "a peacock",
+    "a peacock with open feathers"
+   ]
+  ],
+  [
+   "Crows & pigeons",
+   [
+    "a crow",
+    "pigeons"
+   ]
+  ],
+  [
+   "Hens & chickens",
+   [
+    "a hen",
+    "a rooster",
+    "chickens"
+   ]
+  ],
+  [
+   "Ducks",
+   [
+    "a duck",
+    "ducks in water"
+   ]
+  ],
+  [
+   "Cows & buffaloes",
+   [
+    "a cow",
+    "a buffalo",
+    "cattle"
+   ]
+  ],
+  [
+   "Goats",
+   [
+    "a goat",
+    "goats grazing"
+   ]
+  ],
+  [
+   "Horses",
+   [
+    "a horse",
+    "a person riding a horse"
+   ]
+  ],
+  [
+   "Elephants",
+   [
+    "an elephant",
+    "a decorated temple elephant"
+   ]
+  ],
+  [
+   "Monkeys",
+   [
+    "a monkey",
+    "monkeys on a tree"
+   ]
+  ],
+  [
+   "Fish",
+   [
+    "a fish",
+    "fresh fish at a market"
+   ]
+  ],
+  [
+   "Aquariums",
+   [
+    "an aquarium with fish",
+    "a fish tank"
+   ]
+  ],
+  [
+   "Insects",
+   [
+    "an insect",
+    "a bee",
+    "an ant"
+   ]
+  ],
+  [
+   "Butterflies",
+   [
+    "a butterfly",
+    "a butterfly on a flower"
+   ]
+  ],
+  [
+   "Spiders",
+   [
+    "a spider",
+    "a spider web"
+   ]
+  ],
+  [
+   "Snakes",
+   [
+    "a snake",
+    "a cobra"
+   ]
+  ],
+  [
+   "Lizards & reptiles",
+   [
+    "a lizard",
+    "a turtle",
+    "a crocodile"
+   ]
+  ],
+  [
+   "Wild animals",
+   [
+    "a wild animal",
+    "a tiger",
+    "a deer",
+    "a lion"
+   ]
+  ],
+  [
+   "Zoo",
+   [
+    "animals in a zoo",
+    "a zoo enclosure"
+   ]
+  ],
+  [
+   "Pets with people",
+   [
+    "a person holding a pet",
+    "a person with a dog or a cat"
+   ]
+  ],
+  [
+   "Food & meals",
+   [
+    "a plate of food",
+    "a meal on a dining table",
+    "a restaurant dish"
+   ]
+  ],
+  [
+   "Kerala sadya",
+   [
+    "a south Indian meal on a banana leaf",
+    "a Kerala sadya feast"
+   ]
+  ],
+  [
+   "Biryani",
+   [
+    "biryani",
+    "a plate of chicken biryani"
+   ]
+  ],
+  [
+   "Dosa & idli",
+   [
+    "dosa",
+    "idli and sambar",
+    "a south Indian breakfast"
+   ]
+  ],
+  [
+   "Breakfast",
+   [
+    "breakfast",
+    "eggs and toast",
+    "a breakfast plate"
+   ]
+  ],
+  [
+   "Chicken dishes",
+   [
+    "chicken curry",
+    "fried chicken",
+    "chicken dish"
+   ]
+  ],
+  [
+   "Seafood",
+   [
+    "fish curry",
+    "prawns",
+    "seafood platter",
+    "fried fish"
+   ]
+  ],
+  [
+   "Grills & barbecue",
+   [
+    "grilled meat",
+    "barbecue",
+    "kebabs",
+    "shawarma"
+   ]
+  ],
+  [
+   "Pizza & burgers",
+   [
+    "a pizza",
+    "a burger",
+    "french fries"
+   ]
+  ],
+  [
+   "Noodles & pasta",
+   [
+    "noodles",
+    "pasta",
+    "fried rice"
+   ]
+  ],
+  [
+   "Rice & curry",
+   [
+    "rice and curry",
+    "an Indian thali meal"
+   ]
+  ],
+  [
+   "Snacks & street food",
+   [
+    "snacks",
+    "street food",
+    "fried snacks on a plate"
+   ]
+  ],
+  [
+   "Bakery & bread",
+   [
+    "bread",
+    "a bakery",
+    "puffs and pastries"
+   ]
+  ],
+  [
+   "Cakes",
+   [
+    "a cake",
+    "a decorated cake"
+   ]
+  ],
+  [
+   "Desserts & ice cream",
+   [
+    "a dessert",
+    "ice cream",
+    "a pudding"
+   ]
+  ],
+  [
+   "Sweets",
+   [
+    "Indian sweets",
+    "laddu",
+    "payasam"
+   ]
+  ],
+  [
+   "Fruits",
+   [
+    "fruits",
+    "a bunch of bananas",
+    "mangoes",
+    "a fruit plate"
+   ]
+  ],
+  [
+   "Vegetables",
+   [
+    "vegetables",
+    "fresh vegetables at a market"
+   ]
+  ],
+  [
+   "Coconuts",
+   [
+    "coconuts",
+    "a coconut tree with coconuts",
+    "tender coconut"
+   ]
+  ],
+  [
+   "Tea",
+   [
+    "a cup of tea",
+    "chai in a glass"
+   ]
+  ],
+  [
+   "Coffee",
+   [
+    "a cup of coffee",
+    "latte art",
+    "a coffee shop drink"
+   ]
+  ],
+  [
+   "Juices & shakes",
+   [
+    "a glass of juice",
+    "a milkshake",
+    "a smoothie"
+   ]
+  ],
+  [
+   "Soft drinks",
+   [
+    "a bottle of soft drink",
+    "a can of cola"
+   ]
+  ],
+  [
+   "Drinks & bars",
+   [
+    "a cocktail",
+    "a glass of beer",
+    "a bar counter with drinks",
+    "wine glasses"
+   ]
+  ],
+  [
+   "Restaurant menus",
+   [
+    "a restaurant menu card",
+    "a menu with prices"
+   ]
+  ],
+  [
+   "Cooking",
+   [
+    "cooking in a kitchen",
+    "food being cooked in a pan",
+    "a recipe being prepared"
+   ]
+  ],
+  [
+   "Groceries",
+   [
+    "groceries",
+    "grocery shopping bags",
+    "items on a supermarket shelf"
+   ]
+  ],
+  [
+   "Beaches",
+   [
+    "a beach",
+    "a seashore",
+    "people on a beach"
+   ]
+  ],
+  [
+   "Sea & waves",
+   [
+    "the sea",
+    "ocean waves",
+    "the ocean horizon"
+   ]
+  ],
+  [
+   "Mountains",
+   [
+    "mountains",
+    "a mountain landscape",
+    "snow capped mountains"
+   ]
+  ],
+  [
+   "Hills & hill stations",
+   [
+    "hills",
+    "a hill station view",
+    "a viewpoint over hills"
+   ]
+  ],
+  [
+   "Tea plantations",
+   [
+    "a tea plantation",
+    "tea gardens on hills",
+    "Munnar tea estates"
+   ]
+  ],
+  [
+   "Lakes",
+   [
+    "a lake",
+    "a calm lake with reflections"
+   ]
+  ],
+  [
+   "Rivers",
+   [
+    "a river",
+    "a river flowing through a forest"
+   ]
+  ],
+  [
+   "Backwaters",
+   [
+    "backwaters",
+    "Kerala backwaters with coconut trees"
+   ]
+  ],
+  [
+   "Waterfalls",
+   [
+    "a waterfall"
+   ]
+  ],
+  [
+   "Sunsets",
+   [
+    "a sunset",
+    "an orange sky at dusk"
+   ]
+  ],
+  [
+   "Sunrises",
+   [
+    "a sunrise",
+    "early morning sun rising"
+   ]
+  ],
+  [
+   "Sky & clouds",
+   [
+    "the sky with clouds",
+    "a blue sky",
+    "dramatic clouds"
+   ]
+  ],
+  [
+   "Night sky & stars",
+   [
+    "the night sky with stars",
+    "the milky way"
+   ]
+  ],
+  [
+   "Moon",
+   [
+    "the moon",
+    "a full moon"
+   ]
+  ],
+  [
+   "Rain",
+   [
+    "rain",
+    "a rainy day",
+    "rain drops on a window"
+   ]
+  ],
+  [
+   "Storms & lightning",
+   [
+    "lightning",
+    "a thunderstorm",
+    "dark storm clouds"
+   ]
+  ],
+  [
+   "Fog & mist",
+   [
+    "fog",
+    "mist over hills",
+    "a foggy road"
+   ]
+  ],
+  [
+   "Snow",
+   [
+    "snow",
+    "a snowy landscape"
+   ]
+  ],
+  [
+   "Forests",
+   [
+    "a forest",
+    "a jungle path",
+    "dense trees"
+   ]
+  ],
+  [
+   "Trees",
+   [
+    "a tree",
+    "a big tree",
+    "trees along a road"
+   ]
+  ],
+  [
+   "Paddy fields & farms",
+   [
+    "paddy fields",
+    "a farm",
+    "green fields"
+   ]
+  ],
+  [
+   "Gardens",
+   [
+    "a garden",
+    "a flower garden",
+    "a home garden"
+   ]
+  ],
+  [
+   "Parks",
+   [
+    "a park",
+    "a lawn",
+    "a public park with benches"
+   ]
+  ],
+  [
+   "Flowers",
+   [
+    "a flower",
+    "flowers",
+    "a bouquet of flowers"
+   ]
+  ],
+  [
+   "Roses",
+   [
+    "a rose",
+    "red roses"
+   ]
+  ],
+  [
+   "Lotus & water lilies",
+   [
+    "a lotus flower",
+    "water lilies in a pond"
+   ]
+  ],
+  [
+   "Plants & leaves",
+   [
+    "a plant",
+    "potted plants",
+    "a leaf close up"
+   ]
+  ],
+  [
+   "Mushrooms",
+   [
+    "a mushroom",
+    "mushrooms in the forest"
+   ]
+  ],
+  [
+   "Rocks & caves",
+   [
+    "a cave",
+    "rocks",
+    "a rocky cliff"
+   ]
+  ],
+  [
+   "Deserts",
+   [
+    "a desert",
+    "sand dunes"
+   ]
+  ],
+  [
+   "Rainbows",
+   [
+    "a rainbow"
+   ]
+  ],
+  [
+   "Temples",
+   [
+    "a Hindu temple",
+    "a temple building",
+    "a temple pond"
+   ]
+  ],
+  [
+   "Churches",
+   [
+    "a church",
+    "the inside of a church"
+   ]
+  ],
+  [
+   "Mosques",
+   [
+    "a mosque"
+   ]
+  ],
+  [
+   "Monuments & forts",
+   [
+    "a historic monument",
+    "a fort",
+    "a statue"
+   ]
+  ],
+  [
+   "Palaces",
+   [
+    "a palace",
+    "a royal palace building"
+   ]
+  ],
+  [
+   "Museums",
+   [
+    "a museum",
+    "museum exhibits"
+   ]
+  ],
+  [
+   "Cities & streets",
+   [
+    "a city street",
+    "a busy street",
+    "buildings in a city"
+   ]
+  ],
+  [
+   "Skylines & buildings",
+   [
+    "a city skyline",
+    "tall buildings",
+    "a modern building"
+   ]
+  ],
+  [
+   "Roads & highways",
+   [
+    "a road",
+    "a highway",
+    "a road trip view"
+   ]
+  ],
+  [
+   "Bridges",
+   [
+    "a bridge",
+    "a bridge over a river"
+   ]
+  ],
+  [
+   "Markets",
+   [
+    "a market",
+    "a busy market street",
+    "a fish market"
+   ]
+  ],
+  [
+   "Shops",
+   [
+    "a shop",
+    "a shop counter",
+    "a small store"
+   ]
+  ],
+  [
+   "Malls",
+   [
+    "a shopping mall",
+    "inside a mall"
+   ]
+  ],
+  [
+   "Supermarkets",
+   [
+    "a supermarket aisle",
+    "a supermarket"
+   ]
+  ],
+  [
+   "Restaurants & cafes",
+   [
+    "the inside of a restaurant",
+    "a cafe"
+   ]
+  ],
+  [
+   "Hotels & resorts",
+   [
+    "a resort",
+    "a hotel lobby",
+    "a hotel building"
+   ]
+  ],
+  [
+   "Hotel rooms",
+   [
+    "a hotel room",
+    "a hotel bed"
+   ]
+  ],
+  [
+   "Swimming pools",
+   [
+    "a swimming pool",
+    "people in a swimming pool"
+   ]
+  ],
+  [
+   "Home & rooms",
+   [
+    "the inside of a house",
+    "a room at home"
+   ]
+  ],
+  [
+   "Living rooms",
+   [
+    "a living room",
+    "a sofa in a living room"
+   ]
+  ],
+  [
+   "Bedrooms",
+   [
+    "a bedroom",
+    "a bed with pillows"
+   ]
+  ],
+  [
+   "Kitchens",
+   [
+    "a kitchen",
+    "kitchen counter"
+   ]
+  ],
+  [
+   "Bathrooms",
+   [
+    "a bathroom",
+    "a toilet and wash basin"
+   ]
+  ],
+  [
+   "Balconies & terraces",
+   [
+    "a balcony",
+    "a terrace",
+    "a rooftop"
+   ]
+  ],
+  [
+   "House exteriors",
+   [
+    "a house",
+    "the front of a house",
+    "a villa"
+   ]
+  ],
+  [
+   "Offices",
+   [
+    "an office",
+    "a desk with a computer at work",
+    "an office cubicle"
+   ]
+  ],
+  [
+   "Construction",
+   [
+    "a construction site",
+    "a building under construction",
+    "workers at a construction site"
+   ]
+  ],
+  [
+   "Factories & workshops",
+   [
+    "a factory",
+    "a workshop with machines"
+   ]
+  ],
+  [
+   "Stadiums",
+   [
+    "a stadium",
+    "a cricket stadium",
+    "a football stadium"
+   ]
+  ],
+  [
+   "Cinemas & theatres",
+   [
+    "a movie theatre",
+    "a cinema screen",
+    "theatre seats"
+   ]
+  ],
+  [
+   "Camping",
+   [
+    "a camping tent",
+    "a campfire",
+    "camping in the forest"
+   ]
+  ],
+  [
+   "Amusement parks",
+   [
+    "an amusement park",
+    "a roller coaster",
+    "a giant wheel"
+   ]
+  ],
+  [
+   "Gyms",
+   [
+    "a gym",
+    "gym equipment"
+   ]
+  ],
+  [
+   "Screens & TVs",
+   [
+    "a photo of a computer screen",
+    "a television screen",
+    "a photo of a monitor"
+   ]
+  ],
+  [
+   "Phones",
+   [
+    "a mobile phone",
+    "a smartphone"
+   ]
+  ],
+  [
+   "Laptops & computers",
+   [
+    "a laptop",
+    "a desktop computer",
+    "a keyboard"
+   ]
+  ],
+  [
+   "Cameras",
+   [
+    "a camera",
+    "a DSLR camera",
+    "a camera lens"
+   ]
+  ],
+  [
+   "Headphones & speakers",
+   [
+    "headphones",
+    "earbuds",
+    "a speaker"
+   ]
+  ],
+  [
+   "Watches",
+   [
+    "a wrist watch",
+    "a smartwatch"
+   ]
+  ],
+  [
+   "Jewellery",
+   [
+    "jewellery",
+    "earrings",
+    "a bracelet"
+   ]
+  ],
+  [
+   "Gold jewellery",
+   [
+    "gold jewellery",
+    "a gold necklace",
+    "gold bangles"
+   ]
+  ],
+  [
+   "Rings",
+   [
+    "a ring",
+    "an engagement ring"
+   ]
+  ],
+  [
+   "Shoes",
+   [
+    "shoes",
+    "sandals",
+    "formal shoes"
+   ]
+  ],
+  [
+   "Sneakers",
+   [
+    "sneakers",
+    "sports shoes"
+   ]
+  ],
+  [
+   "Clothes & fashion",
+   [
+    "clothes",
+    "a dress",
+    "clothes in a shop"
+   ]
+  ],
+  [
+   "Sarees",
+   [
+    "a saree",
+    "a woman wearing a saree",
+    "silk sarees"
+   ]
+  ],
+  [
+   "Ethnic wear",
+   [
+    "a kurta",
+    "a churidar",
+    "traditional Indian clothes",
+    "a mundu"
+   ]
+  ],
+  [
+   "Shirts & T-shirts",
+   [
+    "a shirt",
+    "a t-shirt",
+    "a shirt on a hanger"
+   ]
+  ],
+  [
+   "Bags",
+   [
+    "a bag",
+    "a handbag",
+    "a backpack"
+   ]
+  ],
+  [
+   "Sunglasses",
+   [
+    "sunglasses",
+    "a person wearing sunglasses"
+   ]
+  ],
+  [
+   "Perfumes & cosmetics",
+   [
+    "perfume bottles",
+    "cosmetics",
+    "skin care products"
+   ]
+  ],
+  [
+   "Makeup",
+   [
+    "makeup",
+    "a person doing makeup",
+    "lipstick"
+   ]
+  ],
+  [
+   "Hair & beauty",
+   [
+    "a haircut",
+    "a beauty salon",
+    "a hairstyle"
+   ]
+  ],
+  [
+   "Books",
+   [
+    "books",
+    "a book cover",
+    "a bookshelf"
+   ]
+  ],
+  [
+   "Stationery",
+   [
+    "notebooks and pens",
+    "stationery items",
+    "a pencil box"
+   ]
+  ],
+  [
+   "Toys",
+   [
+    "toys",
+    "a teddy bear",
+    "a toy car"
+   ]
+  ],
+  [
+   "Medicines",
+   [
+    "medicines",
+    "tablets and pills",
+    "a medicine strip"
+   ]
+  ],
+  [
+   "Tools",
+   [
+    "tools",
+    "a hammer",
+    "a screwdriver",
+    "a drill machine"
+   ]
+  ],
+  [
+   "Furniture",
+   [
+    "furniture",
+    "a sofa",
+    "a chair",
+    "a table"
+   ]
+  ],
+  [
+   "Home appliances",
+   [
+    "a washing machine",
+    "a refrigerator",
+    "an air conditioner",
+    "a microwave oven"
+   ]
+  ],
+  [
+   "Electrical & wiring",
+   [
+    "electrical wiring",
+    "a switch board",
+    "electric cables"
+   ]
+  ],
+  [
+   "Plumbing & pipes",
+   [
+    "plumbing pipes",
+    "a water tap",
+    "a water tank"
+   ]
+  ],
+  [
+   "Keys & locks",
+   [
+    "keys",
+    "a lock",
+    "a padlock"
+   ]
+  ],
+  [
+   "Gifts",
+   [
+    "a gift box",
+    "a wrapped present",
+    "gifts"
+   ]
+  ],
+  [
+   "Packages & deliveries",
+   [
+    "a delivery package",
+    "a cardboard box",
+    "an online order parcel"
+   ]
+  ],
+  [
+   "Balloons & decorations",
+   [
+    "balloons",
+    "party decorations",
+    "a decorated stage"
+   ]
+  ],
+  [
+   "Lamps & candles",
+   [
+    "a lamp",
+    "candles",
+    "a traditional oil lamp"
+   ]
+  ],
+  [
+   "Musical instruments",
+   [
+    "a musical instrument",
+    "a guitar",
+    "a keyboard piano",
+    "drums"
+   ]
+  ],
+  [
+   "Cricket",
+   [
+    "a cricket match",
+    "a cricket bat and ball",
+    "people playing cricket"
+   ]
+  ],
+  [
+   "Football",
+   [
+    "a football match",
+    "a person playing football"
+   ]
+  ],
+  [
+   "Badminton & tennis",
+   [
+    "a badminton court",
+    "people playing badminton",
+    "a tennis racket"
+   ]
+  ],
+  [
+   "Gym & fitness",
+   [
+    "a person working out",
+    "dumbbells",
+    "a fitness selfie"
+   ]
+  ],
+  [
+   "Yoga",
+   [
+    "a person doing yoga",
+    "a yoga mat"
+   ]
+  ],
+  [
+   "Swimming",
+   [
+    "a person swimming"
+   ]
+  ],
+  [
+   "Trekking & hiking",
+   [
+    "people trekking",
+    "hiking on a mountain trail"
+   ]
+  ],
+  [
+   "Travel & luggage",
+   [
+    "a suitcase",
+    "travel luggage",
+    "a passport and tickets"
+   ]
+  ],
+  [
+   "Memes",
+   [
+    "a meme with text",
+    "a funny image with captions"
+   ]
+  ],
+  [
+   "Cartoons & anime",
+   [
+    "a cartoon",
+    "an anime character",
+    "a comic"
+   ]
+  ],
+  [
+   "Greetings & quotes",
+   [
+    "a quote on an image",
+    "a festival greeting card",
+    "a motivational quote"
+   ]
+  ],
+  [
+   "Good morning wishes",
+   [
+    "a good morning greeting image",
+    "a good night wish image"
+   ]
+  ],
+  [
+   "Posters & flyers",
+   [
+    "a poster",
+    "an event flyer",
+    "a movie poster"
+   ]
+  ],
+  [
+   "Advertisements",
+   [
+    "an advertisement",
+    "a sale offer banner"
+   ]
+  ],
+  [
+   "Charts & infographics",
+   [
+    "a chart",
+    "an infographic",
+    "a graph"
+   ]
+  ],
+  [
+   "Maps",
+   [
+    "a map",
+    "a screenshot of a map",
+    "directions on a map"
+   ]
+  ],
+  [
+   "QR codes",
+   [
+    "a QR code",
+    "a barcode"
+   ]
+  ],
+  [
+   "Handwritten notes",
+   [
+    "handwritten notes",
+    "handwriting on paper"
+   ]
+  ],
+  [
+   "Whiteboards",
+   [
+    "a whiteboard with writing",
+    "a blackboard"
+   ]
+  ],
+  [
+   "Printed documents",
+   [
+    "a printed document",
+    "a page of text",
+    "a typed letter"
+   ]
+  ],
+  [
+   "Bills & receipts",
+   [
+    "a bill",
+    "a receipt",
+    "an invoice"
+   ]
+  ],
+  [
+   "Bank & payments",
+   [
+    "a payment screenshot",
+    "a bank statement",
+    "a UPI payment confirmation"
+   ]
+  ],
+  [
+   "Chat screenshots",
+   [
+    "a screenshot of a chat conversation",
+    "a WhatsApp chat screenshot"
+   ]
+  ],
+  [
+   "Social media posts",
+   [
+    "a screenshot of an Instagram post",
+    "a screenshot of a social media post"
+   ]
+  ],
+  [
+   "App screenshots",
+   [
+    "a screenshot of a phone app",
+    "a mobile app user interface",
+    "a settings screen on a phone"
+   ]
+  ],
+  [
+   "Website screenshots",
+   [
+    "a screenshot of a website",
+    "a web page in a browser"
+   ]
+  ],
+  [
+   "Games",
+   [
+    "a screenshot of a mobile game",
+    "a video game scene"
+   ]
+  ],
+  [
+   "Video calls",
+   [
+    "a video call screenshot",
+    "people on a video call"
+   ]
+  ],
+  [
+   "News",
+   [
+    "a news article screenshot",
+    "a newspaper page",
+    "breaking news on TV"
+   ]
+  ],
+  [
+   "Movies & TV",
+   [
+    "a still from a movie",
+    "a scene from a TV show",
+    "a film actor on screen"
+   ]
+  ],
+  [
+   "Shopping screenshots",
+   [
+    "a screenshot of an online shopping product page",
+    "a product listing with price"
+   ]
+  ],
+  [
+   "Tickets & boarding passes",
+   [
+    "a ticket",
+    "a boarding pass",
+    "a movie ticket"
+   ]
+  ],
+  [
+   "ID cards",
+   [
+    "an identity card",
+    "a driving licence card",
+    "a card with a photo and text"
+   ]
+  ],
+  [
+   "Certificates",
+   [
+    "a certificate",
+    "an award certificate"
+   ]
+  ],
+  [
+   "Money & cash",
+   [
+    "money",
+    "currency notes",
+    "coins"
+   ]
+  ],
+  [
+   "Calendars & schedules",
+   [
+    "a calendar",
+    "a timetable",
+    "a schedule"
+   ]
+  ],
+  [
+   "Visiting cards",
+   [
+    "a business card",
+    "a visiting card"
+   ]
+  ],
+  [
+   "Letters & envelopes",
+   [
+    "a letter",
+    "an envelope"
+   ]
+  ],
+  [
+   "Forms & applications",
+   [
+    "a filled form",
+    "an application form"
+   ]
+  ],
+  [
+   "Drawings & art",
+   [
+    "a drawing",
+    "a sketch",
+    "a child's drawing"
+   ]
+  ],
+  [
+   "Paintings",
+   [
+    "a painting",
+    "a painting on canvas"
+   ]
+  ],
+  [
+   "Tattoos & mehndi",
+   [
+    "a tattoo",
+    "mehndi henna on hands"
+   ]
+  ],
+  [
+   "Logos & designs",
+   [
+    "a logo",
+    "a graphic design",
+    "a design mockup"
+   ]
+  ],
+  [
+   "Wallpapers",
+   [
+    "a phone wallpaper",
+    "a beautiful desktop wallpaper"
+   ]
+  ]
+ ],
+ "background": [
+  "a photo",
+  "a random object",
+  "a blurry photo",
+  "a dark photo",
+  "a photo of a wall",
+  "a photo of the floor",
+  "an indoor scene",
+  "an outdoor scene",
+  "a close up photo",
+  "a photo of something",
+  "a picture"
+ ],
+ "person": [
+  "a photo of a person",
+  "a photo of people",
+  "a selfie",
+  "a group photo of people",
+  "a portrait of someone",
+  "a person standing"
+ ],
+ "noperson": [
+  "a photo with no people",
+  "a landscape with no people",
+  "a photo of an object",
+  "a photo of food",
+  "a photo of an animal",
+  "a screenshot",
+  "a photo of a building",
+  "a photo of a vehicle",
+  "a photo of a document",
+  "an empty room",
+  "a photo of the sky"
+ ]
+}
